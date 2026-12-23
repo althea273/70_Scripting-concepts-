@@ -1,0 +1,36 @@
+body {
+    background-color: lightyellow;
+    font-family: Arial;
+}
+
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+table {
+    border-collapse: collapse;
+    width: 70%;
+    margin: auto;
+}
+
+caption {
+    font-size: 22px;
+    font-weight: bold;
+    color: darkred;
+    padding: 10px;
+}
+
+th {
+    background-color: lightblue;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+table, th, td {
+    border: 2px solid black;
+}

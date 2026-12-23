@@ -1,0 +1,91 @@
+
+<html>
+<head>
+    <title>D.Y. Patil College</title>
+
+    <style>
+        /* Hover Effect */
+        hover:hover {
+            color: red;
+            background-color: lightblue;
+            font-size: 20px;
+        }
+
+        /* Blink Effect */
+        blink {
+            animation: blink 1s infinite;
+        }
+
+        @keyframes blink {
+            50% {
+                opacity: 0;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1 align="center">
+        D.Y. Patil College of Engineering and Technology
+    </h1>
+
+    <center>
+        <blink>Welcome to Our College!</blink>
+    </center>
+
+    <br>
+
+    <table border="1" align="center" cellpadding="10">
+
+        <caption><b>Department and Students</b></caption>
+
+        <tr>
+            <th>Sr. No.</th>
+            <th>Department</th>
+            <th>Students</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td><hover>Computer Science</hover></td>
+            <td>120</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td><hover>Information Technology</hover></td>
+            <td>100</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td><hover>Mechanical</hover></td>
+            <td>90</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td><hover>Civil</hover></td>
+            <td>80</td>
+        </tr>
+
+        <tr>
+            <td>5</td>
+            <td><hover>Electrical</hover></td>
+            <td>70</td>
+        </tr>
+
+    </table>
+
+    <br><br>
+
+    <center>
+        <button onclick="alert('Welcome to D.Y. Patil College!')">
+            Click for Pop-up
+        </button>
+    </center>
+
+</body>
+</html>
